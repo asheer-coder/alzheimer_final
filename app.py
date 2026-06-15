@@ -5,7 +5,7 @@ from PIL import Image
 import numpy as np
 
 # Load Model
-model = load_model("model.h5")
+model = load_model("alzheimer-detection.h5")
 
 IMG_SIZE = (128, 128)
 
